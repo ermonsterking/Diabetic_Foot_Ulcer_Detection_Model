@@ -1,0 +1,1 @@
+# Diabetic_Foot_Ulcer_Detection_Model
